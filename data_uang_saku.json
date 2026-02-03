@@ -1,0 +1,11 @@
+{
+    "saldo": 50000,
+    "riwayat": [
+        {
+            "tanggal": "2026-02-03 08:15:34",
+            "tipe": "pemasukan",
+            "jumlah": 50000,
+            "deskripsi": "jajan kantin"
+        }
+    ]
+}
